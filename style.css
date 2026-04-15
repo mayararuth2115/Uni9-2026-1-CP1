@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #002740;
+    color: white;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.servicos {
+    padding: 20px;
+}
+
+footer {
+    background-color: #002740;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
